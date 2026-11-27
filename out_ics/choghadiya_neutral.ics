@@ -6,602 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Choghadiya NEUTRAL (Amsterdam)
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
-UID:61fbe738b367f8192c5cb42a6241e11625b20791@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T081000
-DTEND;TZID=Europe/Amsterdam:20261120T091400
-SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:1\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:204627aeb1524261a627e5b2321d7c4350c1ae1d@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T091400
-DTEND;TZID=Europe/Amsterdam:20261120T101800
-SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:de25650f53d4a21ed3455f288d4589816808b786@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T101800
-DTEND;TZID=Europe/Amsterdam:20261120T112200
-SUMMARY:A S:A C:A S:3.5 SS:2.5 CS:3.5
-DESCRIPTION:BaseScore: 3.5 (Chogh:3\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:66d148987dd536a432ec207d4e5a5a8f4545eeb1@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T112200
-DTEND;TZID=Europe/Amsterdam:20261120T122600
-SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-0.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -0.5\nAbhijit: Yes\nTransit: Uttara Bhadrapada / Meena\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Abhijit Muhurat\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:88bf1c29ceb8e5837d212969ab01f9ff69a01155@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T133000
-DTEND;TZID=Europe/Amsterdam:20261120T143400
-SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:43eeb4ab2820450e9bbd7eb0ad55d00e1f3b662b@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T143400
-DTEND;TZID=Europe/Amsterdam:20261120T153700
-SUMMARY:U S:N C:A S:-0.5 SS:-1.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-1\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Avoid\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:49e83c6fcbb424edd7f53a014d9067eac6ea13d9@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T153700
-DTEND;TZID=Europe/Amsterdam:20261120T164100
-SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:1\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:478a24337e46eccacc15dff6d219e8a98b8d3435@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T164100
-DTEND;TZID=Europe/Amsterdam:20261120T183800
-SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b2f5632f293359356e4c433444f95c2ca462181a@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T183800
-DTEND;TZID=Europe/Amsterdam:20261120T203400
-SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:761867196316bdb41e56dfdec83ed6b1a1044426@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T203400
-DTEND;TZID=Europe/Amsterdam:20261120T223000
-SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:63d6440a0180a4f13766bcdc35c6685ed867c1f2@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261120T223000
-DTEND;TZID=Europe/Amsterdam:20261121T002700
-SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-1\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ba96041668bf3041e0eed6ab67c01accdf84a40f@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T041900
-DTEND;TZID=Europe/Amsterdam:20261121T061600
-SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:1\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:adee27cdce2e3935b1ba0b0a06e512cf4e59fa28@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T061600
-DTEND;TZID=Europe/Amsterdam:20261121T081200
-SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Uttara Bhadrapada / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5b62cd3318f5b5a36eb6377901ce1f17c87d6d75@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T081200
-DTEND;TZID=Europe/Amsterdam:20261121T091500
-SUMMARY:K S:N C:A S:1.5 SS:-0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bc53658c9e2793ad3f93deb340f1bed39b32d812@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T101900
-DTEND;TZID=Europe/Amsterdam:20261121T112300
-SUMMARY:R S:N C:A S:1.5 SS:0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Avoid\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8410a4fccb2fb5524333f02233b759f96579b0c7@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T133000
-DTEND;TZID=Europe/Amsterdam:20261121T143300
-SUMMARY:L S:A C:A S:5.5 SS:3.5 CS:5.5
-DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 3.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a706ce372dc36d7056918b850909b5f9af4a3f3b@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T153700
-DTEND;TZID=Europe/Amsterdam:20261121T164000
-SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:d5ada3bdde2b8bb57fea1428e4b4c59b8f16d0f9@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261121T164000
-DTEND;TZID=Europe/Amsterdam:20261121T183700
-SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b613dc27479dadff19cd3f4e9a0285408937e3c8@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T022400
-DTEND;TZID=Europe/Amsterdam:20261122T042000
-SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a88ecc7ee4b06dcdac0ea8485c9183eeba407104@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T042000
-DTEND;TZID=Europe/Amsterdam:20261122T061700
-SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c6d8c5c79533d99a7a93b12a9b75e22113c118b2@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T061700
-DTEND;TZID=Europe/Amsterdam:20261122T081400
-SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c43f648d8e747a2a4e86651f5dda9ab4185f2600@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T081400
-DTEND;TZID=Europe/Amsterdam:20261122T091700
-SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ac99cbb20fd12726cd58669cf56a3aa217e7d831@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T112300
-DTEND;TZID=Europe/Amsterdam:20261122T122600
-SUMMARY:A S:A C:A S:4.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 4.5 (Chogh:3\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: Yes\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\, Abhijit Muhurat\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:41f2986c37da6ed20ddc35411692f29ebdadb7e9@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T122600
-DTEND;TZID=Europe/Amsterdam:20261122T132900
-SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: 0.5\nAbhijit: Yes\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Abhijit Muhurat\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1dbdb4a77b24c82accad76137e26eb6f25d58236@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T143300
-DTEND;TZID=Europe/Amsterdam:20261122T153600
-SUMMARY:R S:N C:A S:-0.5 SS:-1.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:4b2e399bc9836b3da02def2b11509caeb5f20ccf@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T153600
-DTEND;TZID=Europe/Amsterdam:20261122T163900
-SUMMARY:U S:N C:A S:0.5 SS:-0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a382b742ff38df6f2b7bfeb60821c6a9d989e864@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261122T223000
-DTEND;TZID=Europe/Amsterdam:20261123T002700
-SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5e06c80a8384dda2db90513994a3d4014c8f6e92@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T002700
-DTEND;TZID=Europe/Amsterdam:20261123T022400
-SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:e43ced3ee69aadac5cf6b06dfbdd356590b9fac5@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T022400
-DTEND;TZID=Europe/Amsterdam:20261123T042100
-SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
-DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5a2d8ce8a3ae973fa9543d26bea65cb22501945a@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T042100
-DTEND;TZID=Europe/Amsterdam:20261123T061800
-SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:275a724d97fb48bdd6cbb3abfbdd615c57264a1e@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T091800
-DTEND;TZID=Europe/Amsterdam:20261123T102100
-SUMMARY:K S:N C:A S:1.5 SS:-0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:103053599a85ab1c6ac983dc2ecf9d52ecfa681f@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T112400
-DTEND;TZID=Europe/Amsterdam:20261123T122700
-SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: Yes\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6dfa66a13b38f8febd859e47b2fb59c812f92d8f@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T132900
-DTEND;TZID=Europe/Amsterdam:20261123T143200
-SUMMARY:C S:A C:A S:4.5 SS:3.5 CS:4.5
-DESCRIPTION:BaseScore: 4.5 (Chogh:1\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 3.5\nContinueScore: 4.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ef45d2cc652563c1d57820f9475fed467786a92c@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T143200
-DTEND;TZID=Europe/Amsterdam:20261123T153500
-SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:0ef1b9d8eefc4d209125109976d41072dc763fe2@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T183500
-DTEND;TZID=Europe/Amsterdam:20261123T203300
-SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:72a2bcb9bdf6baa4b09aabab3212b734d99e9b4f@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T203300
-DTEND;TZID=Europe/Amsterdam:20261123T223000
-SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8a81fcc20de84887d088df6f5e60df48a6f65129@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261123T223000
-DTEND;TZID=Europe/Amsterdam:20261124T002700
-SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Bharani / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:dd0e86dfb80f6b22920e25aaf4812b0c1f5c495a@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T081700
-DTEND;TZID=Europe/Amsterdam:20261124T091900
-SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:e1880a41c0e751daee0ce22ba5b425cf610c6549@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T091900
-DTEND;TZID=Europe/Amsterdam:20261124T102200
-SUMMARY:U S:N C:A S:0.5 SS:-0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Avoid\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a1e13a962878091a40df618f01cbad068ec095dd@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T102200
-DTEND;TZID=Europe/Amsterdam:20261124T112400
-SUMMARY:C S:A C:A S:2.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c6f6daf297cccf61d3034cc776a856502dbb7bca@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T122700
-DTEND;TZID=Europe/Amsterdam:20261124T132900
-SUMMARY:A S:A C:A S:4.5 SS:4.5 CS:5.5
-DESCRIPTION:BaseScore: 4.5 (Chogh:3\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: Yes\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\, Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:29a0c762557f341e34e15fa3a5adef6f546f256a@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T132900
-DTEND;TZID=Europe/Amsterdam:20261124T143200
-SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:4f6764561aee69569ffdce45a50a6e2358d4da22@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T143200
-DTEND;TZID=Europe/Amsterdam:20261124T153400
-SUMMARY:S S:A C:A S:3.5 SS:2.5 CS:3.5
-DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b9d9b3fff5e24fe7064b7c361973c104571a700d@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T153400
-DTEND;TZID=Europe/Amsterdam:20261124T163700
-SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:1dbdfa9a1b7b536ade9cf02bae97fc9d44d3249c@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T163700
-DTEND;TZID=Europe/Amsterdam:20261124T183500
-SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8a331ff3d9d61f93729e6c6b9223e6140fb57539@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T183500
-DTEND;TZID=Europe/Amsterdam:20261124T203200
-SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
-DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:00bb4e01d027a649929856a033095ec8814938ca@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261124T203200
-DTEND;TZID=Europe/Amsterdam:20261124T223000
-SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8a43f9f9c0d0b18ebf7360d42cc2846fce205997@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T042300
-DTEND;TZID=Europe/Amsterdam:20261125T062100
-SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f8e5cc4f974477a045177b85e1d09a75b83caea6@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T062100
-DTEND;TZID=Europe/Amsterdam:20261125T081900
-SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
-DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f87ba1ac0316057dcf644a9b7c477b549dfae8bd@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T092100
-DTEND;TZID=Europe/Amsterdam:20261125T102300
-SUMMARY:A S:A C:A S:7.5 SS:6.5 CS:7.5
-DESCRIPTION:BaseScore: 7.5 (Chogh:3\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 6.5\nContinueScore: 7.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:e7a7ec3f141340ceacca22e6bec04dcd4aa76fcf@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T102300
-DTEND;TZID=Europe/Amsterdam:20261125T112500
-SUMMARY:K S:A C:A S:2.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:-2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:e573ac4909f1be4e1781ef3679792e41f8e0fe94@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T112500
-DTEND;TZID=Europe/Amsterdam:20261125T122700
-SUMMARY:S S:A C:A S:6.5 SS:5.5 CS:6.5
-DESCRIPTION:BaseScore: 6.5 (Chogh:2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 5.5\nContinueScore: 6.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8e23613a2fb32339e118b1414e4a154778f3fe58@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261125T122700
-DTEND;TZID=Europe/Amsterdam:20261125T132900
-SUMMARY:R S:N C:A S:2.5 SS:0.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:-2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Avoid\nContinue: Allowed\nTags: Vaar Vela\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8479caae55d4aa73688dd38ea9170703f9184cab@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T042400
-DTEND;TZID=Europe/Amsterdam:20261126T062200
-SUMMARY:L S:A C:A S:6.5 SS:5.5 CS:6.5
-DESCRIPTION:BaseScore: 6.5 (Chogh:2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 5.5\nContinueScore: 6.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:297d683ae14a07943f1393efcf7783c36a0e9576@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T082000
-DTEND;TZID=Europe/Amsterdam:20261126T092200
-SUMMARY:S S:N C:A S:1.5 SS:0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:58f13c72400b3963ca191bbd691bccc7d76bd97a@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T092200
-DTEND;TZID=Europe/Amsterdam:20261126T102400
-SUMMARY:R S:A C:A S:-2.5 SS:-2.5 CS:-2.5
-DESCRIPTION:BaseScore: -2.5 (Chogh:-2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -2.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:91f7e3797b9c97053e3107c3596a5f7fab2fb607@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T102400
-DTEND;TZID=Europe/Amsterdam:20261126T112600
-SUMMARY:U S:N C:A S:-1.5 SS:-2.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-1\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6ebe69b574b89fe6bd5a8fe8ebdc7e233ebdddc4@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T112600
-DTEND;TZID=Europe/Amsterdam:20261126T122800
-SUMMARY:C S:A C:A S:0.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:1\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: Yes\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:09036d0106780a459f65798e98f7fa9eb0d7a24d@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T132900
-DTEND;TZID=Europe/Amsterdam:20261126T143100
-SUMMARY:A S:A C:A S:2.5 SS:1.5 CS:2.5
-DESCRIPTION:BaseScore: 2.5 (Chogh:3\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8cfccd7151064902fc27c98c93ddaca838c16769@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T153300
-DTEND;TZID=Europe/Amsterdam:20261126T163500
-SUMMARY:S S:N C:A S:1.5 SS:0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:4edb107bd3d0bef91c42f2b943141ed260374cb1@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T183300
-DTEND;TZID=Europe/Amsterdam:20261126T203200
-SUMMARY:C S:A C:A S:0.5 SS:0.5 CS:0.5
-DESCRIPTION:BaseScore: 0.5 (Chogh:1\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:74b3191262953a82339b93be5283394cdfc226c2@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T203200
-DTEND;TZID=Europe/Amsterdam:20261126T223000
-SUMMARY:R S:A C:A S:-2.5 SS:-2.5 CS:-2.5
-DESCRIPTION:BaseScore: -2.5 (Chogh:-2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -2.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8cba064fcffbb6f480eb27d4534f86787565b411@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261126T223000
-DTEND;TZID=Europe/Amsterdam:20261127T002800
-SUMMARY:K S:A C:A S:-2.5 SS:-2.5 CS:-2.5
-DESCRIPTION:BaseScore: -2.5 (Chogh:-2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -2.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ef7b16e81e5acd2948f95f6f7d48de6c6f46149b@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261127T002800
-DTEND;TZID=Europe/Amsterdam:20261127T022700
-SUMMARY:L S:N C:A S:1.5 SS:0.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:d2dbcbf10d5975ce775776150716eb69064127d8@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261127T022700
-DTEND;TZID=Europe/Amsterdam:20261127T042500
-SUMMARY:U S:A C:A S:-1.5 SS:-1.5 CS:-1.5
-DESCRIPTION:BaseScore: -1.5 (Chogh:-1\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:6a3816565117fd9f11632c8a6b89a451b4c4738f@muhurat-ams
-DTSTAMP:20261120T080040
-DTSTART;TZID=Europe/Amsterdam:20261127T042500
-DTEND;TZID=Europe/Amsterdam:20261127T062300
-SUMMARY:S S:A C:A S:1.5 SS:1.5 CS:1.5
-DESCRIPTION:BaseScore: 1.5 (Chogh:2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:5b3f7f8e9f8f2768d9a54c718415db369e85b3cf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T092300
 DTEND;TZID=Europe/Amsterdam:20261127T102500
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -610,7 +16,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c5494b4da6d25207375e22970c897082d45f5bc1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T102500
 DTEND;TZID=Europe/Amsterdam:20261127T112600
 SUMMARY:A S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -619,7 +25,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:23d6149853dae2fc27de75844e958c76fe7516e3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T112600
 DTEND;TZID=Europe/Amsterdam:20261127T122800
 SUMMARY:K S:N C:A S:0.5 SS:-0.5 CS:1.5
@@ -628,7 +34,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b979cb6479935b1eef4b866755e59663df2afe39@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T132900
 DTEND;TZID=Europe/Amsterdam:20261127T143100
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -637,7 +43,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ab921c90d92c1efe5f57b2157a5b5927934657@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T143100
 DTEND;TZID=Europe/Amsterdam:20261127T153200
 SUMMARY:U S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -646,7 +52,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1548328385bf6d60a919aa888d21f54248b1a1f5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T163400
 DTEND;TZID=Europe/Amsterdam:20261127T183300
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -655,7 +61,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5a61c7a4f41f5e815bd5cc4cf83e2d8e7f0ca9df@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T183300
 DTEND;TZID=Europe/Amsterdam:20261127T203100
 SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -664,7 +70,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a83a0dc297f45177584e178a183fccca922ff729@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T203100
 DTEND;TZID=Europe/Amsterdam:20261127T223000
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -673,7 +79,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:398df0207d1854c20cb7e450e967532fd8c8e96d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261127T223000
 DTEND;TZID=Europe/Amsterdam:20261128T002900
 SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -682,7 +88,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb71d13658b6c8e5843eaeecd6dc84ef6895efb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T062500
 DTEND;TZID=Europe/Amsterdam:20261128T082300
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -691,7 +97,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1e14e5d554d4d16b48d40233dee3c98a51ee4b1e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T082300
 DTEND;TZID=Europe/Amsterdam:20261128T092400
 SUMMARY:K S:N C:A S:-0.5 SS:-2.5 CS:-0.5
@@ -700,7 +106,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:91f1fa47cc76dd9787635da0e9a903ee55ce9e4d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T102600
 DTEND;TZID=Europe/Amsterdam:20261128T112700
 SUMMARY:R S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -709,7 +115,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:27b92d8401be14d1ae82f4c900293c58cbe3bebf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T112700
 DTEND;TZID=Europe/Amsterdam:20261128T122800
 SUMMARY:U S:A C:A S:0.5 SS:1.5 CS:1.5
@@ -718,7 +124,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cbe2bd78356cf2f4047f4f3f24cfb61d10634e76@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T132900
 DTEND;TZID=Europe/Amsterdam:20261128T143100
 SUMMARY:L S:A C:A S:3.5 SS:1.5 CS:3.5
@@ -727,7 +133,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1fc3a957b36b5e3013143bd27101d1cb5510e8c9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T153200
 DTEND;TZID=Europe/Amsterdam:20261128T163300
 SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -736,7 +142,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f9365e95a4fed7fae873364b1dc63d2bae36200a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T163300
 DTEND;TZID=Europe/Amsterdam:20261128T183200
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -745,7 +151,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:02ca9f99480e38bbd85adf6bbdc4bd851ef366c6@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261128T183200
 DTEND;TZID=Europe/Amsterdam:20261128T203100
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -754,7 +160,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f11fadf3e2753b77d8c4b1898157041557e4957a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T022800
 DTEND;TZID=Europe/Amsterdam:20261129T042700
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -763,7 +169,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e0241d7ff230627cb6ad82b634c622aaa5a9e5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T042700
 DTEND;TZID=Europe/Amsterdam:20261129T062600
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -772,7 +178,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:318b4cccb86d2daf399fbe0aae158680a33536a2@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T062600
 DTEND;TZID=Europe/Amsterdam:20261129T082500
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -781,7 +187,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cbca89728a328e424d384ac2cbb10df3faf01297@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T112800
 DTEND;TZID=Europe/Amsterdam:20261129T122900
 SUMMARY:A S:A C:A S:7.5 SS:7.5 CS:8.5
@@ -790,7 +196,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:370f8c35c45680a85223a5eaa8fd3ce556e56b1a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T122900
 DTEND;TZID=Europe/Amsterdam:20261129T132900
 SUMMARY:K S:A C:A S:2.5 SS:1.5 CS:3.5
@@ -799,7 +205,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2b349bbff451b4cb8bccf4ada106bd4524712703@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T143000
 DTEND;TZID=Europe/Amsterdam:20261129T153100
 SUMMARY:R S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -808,7 +214,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e455c8ab9f383b71592bcd08f97a11778fecf031@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261129T153100
 DTEND;TZID=Europe/Amsterdam:20261129T163200
 SUMMARY:U S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -817,7 +223,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6aabf2284244a074d17680a17fd682b66c0d64f4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T022900
 DTEND;TZID=Europe/Amsterdam:20261130T042800
 SUMMARY:L S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -826,7 +232,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:65baf14c8b8adc5f5ca7046eecb8dfe9678155a2@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T092700
 DTEND;TZID=Europe/Amsterdam:20261130T102800
 SUMMARY:K S:N C:A S:-1.5 SS:-3.5 CS:-1.5
@@ -835,7 +241,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d9333b9d8274be13ffae8da015c43f0baa270799@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T112800
 DTEND;TZID=Europe/Amsterdam:20261130T122900
 SUMMARY:R S:N C:A S:-1.5 SS:-1.5 CS:-0.5
@@ -844,7 +250,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:708e1f1e2d18e356b89d1f22bb462c4e2c8fdcf4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T122900
 DTEND;TZID=Europe/Amsterdam:20261130T133000
 SUMMARY:U S:A C:A S:-0.5 SS:0.5 CS:0.5
@@ -853,7 +259,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:36608b4617ca06e0d59d9a428da737aa2c627c1d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T133000
 DTEND;TZID=Europe/Amsterdam:20261130T143000
 SUMMARY:C S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -862,7 +268,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d4eae70bdac565b4d3e882ea467a32c9cfefcd9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T143000
 DTEND;TZID=Europe/Amsterdam:20261130T153100
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -871,7 +277,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:120de70d12ae0895de2a4620e575ca87bfa6f7e4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T163200
 DTEND;TZID=Europe/Amsterdam:20261130T183100
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -880,7 +286,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:32b8530d396a1fcbb1c8bf947f6f7ea85ce0fe1e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T183100
 DTEND;TZID=Europe/Amsterdam:20261130T203100
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -889,7 +295,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:88feb8a825709220ad0d7ac9391116b8910d53bd@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T203100
 DTEND;TZID=Europe/Amsterdam:20261130T223000
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -898,7 +304,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5336ddbed09bf15c28e292631d055236b1093b97@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261130T223000
 DTEND;TZID=Europe/Amsterdam:20261201T003000
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -907,7 +313,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd1c37b4ccaba74b75e35ce9121e30bdd8f6ef1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T003000
 DTEND;TZID=Europe/Amsterdam:20261201T022900
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -916,7 +322,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f0bcfb6393ec18ef961e3938659e034808466035@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T062800
 DTEND;TZID=Europe/Amsterdam:20261201T082800
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -925,7 +331,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4a37007de50e915587bb937127aa5ec3f127ac04@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T082800
 DTEND;TZID=Europe/Amsterdam:20261201T092800
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -934,7 +340,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0d666f062d759d46ef3b81b7f09d8fd47ea9e51d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T092800
 DTEND;TZID=Europe/Amsterdam:20261201T102800
 SUMMARY:U S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -943,7 +349,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:928228243c65d26dc9b2f9e2c423302d7381328d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T102800
 DTEND;TZID=Europe/Amsterdam:20261201T112900
 SUMMARY:C S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -952,7 +358,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9c41bca4323c8c2d020039938781ef81ac780ea3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T122900
 DTEND;TZID=Europe/Amsterdam:20261201T133000
 SUMMARY:A S:A C:A S:5.5 SS:5.5 CS:6.5
@@ -961,7 +367,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0548fda2fe554c453f3b218d688c38355440f299@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T133000
 DTEND;TZID=Europe/Amsterdam:20261201T143000
 SUMMARY:K S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -970,7 +376,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:62afdbbff679e75f285d5fbf958fd57e7b71a2e3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T143000
 DTEND;TZID=Europe/Amsterdam:20261201T153000
 SUMMARY:S S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -979,7 +385,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cb6c3db8dd7e83147e65a7eb09edc36fd2f89584@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T153000
 DTEND;TZID=Europe/Amsterdam:20261201T163100
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -988,7 +394,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:51cfb55f2fdda8df8fd6f25999217ce839c428bc@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T163100
 DTEND;TZID=Europe/Amsterdam:20261201T183100
 SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -997,7 +403,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7f84acda129ea9f0ca7d10a597a3447bacd9c93e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T183100
 DTEND;TZID=Europe/Amsterdam:20261201T203000
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1006,7 +412,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:57a06c2084948f95ebdf798bbe267cb54af7056e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261201T203000
 DTEND;TZID=Europe/Amsterdam:20261201T223000
 SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1015,7 +421,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d253b1a646d4720093178c015fbd89f967b6c0ab@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T043000
 DTEND;TZID=Europe/Amsterdam:20261202T062900
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1024,7 +430,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7c12b959f4e31bc87fa5c2be41fee0917eaafe0c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T062900
 DTEND;TZID=Europe/Amsterdam:20261202T082900
 SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1033,7 +439,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d59f9d6407d5989302f6e2c1f91ffd92598aac4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T092900
 DTEND;TZID=Europe/Amsterdam:20261202T102900
 SUMMARY:A S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1042,7 +448,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cd5d507d8bb13cc9629f641e3ced51b9b48f88ec@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T102900
 DTEND;TZID=Europe/Amsterdam:20261202T113000
 SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-1.5
@@ -1051,7 +457,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:659e05423b0aae6b931e368417281e53c1d023b2@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T113000
 DTEND;TZID=Europe/Amsterdam:20261202T123000
 SUMMARY:S S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1060,7 +466,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fbc9c8a889226ff521ab17ff037cfca99d492cff@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T123000
 DTEND;TZID=Europe/Amsterdam:20261202T133000
 SUMMARY:R S:N C:A S:-1.5 SS:-3.5 CS:-1.5
@@ -1069,7 +475,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:494c90b3cd6df65cea1555bead902f6940ab221d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T133000
 DTEND;TZID=Europe/Amsterdam:20261202T143000
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1078,7 +484,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fc9d6b2741cc88d3ce4751bf531f5f8a2ffd3c4c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T143000
 DTEND;TZID=Europe/Amsterdam:20261202T153000
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1087,7 +493,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:86a03787da1003b3212795b3919a479d07b52139@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T163000
 DTEND;TZID=Europe/Amsterdam:20261202T183000
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1096,7 +502,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:35aa4c8984438581ad7eb846295511bab74f92c5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261202T223000
 DTEND;TZID=Europe/Amsterdam:20261203T003000
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1105,7 +511,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2ca3e1b32d2598141fb45dd1c7f192d84efd82e9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T003000
 DTEND;TZID=Europe/Amsterdam:20261203T023000
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1114,7 +520,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5b45df9a3e98fc2d6f76de8668f87d11735b2c0f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T023000
 DTEND;TZID=Europe/Amsterdam:20261203T043000
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1123,7 +529,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3932511d2f8023aa421bd5f5595e12520d2147b8@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T043000
 DTEND;TZID=Europe/Amsterdam:20261203T063000
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1132,7 +538,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:03dc0337801068bc18cdb9e6a3abaae44c31c694@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T063000
 DTEND;TZID=Europe/Amsterdam:20261203T083100
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1141,7 +547,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:286aab8063c03170e9495de8fa51a6ec3144e2c4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T083100
 DTEND;TZID=Europe/Amsterdam:20261203T093000
 SUMMARY:S S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -1150,7 +556,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:06d53255d7bcee8c249d884efc850767d8189766@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T103000
 DTEND;TZID=Europe/Amsterdam:20261203T113000
 SUMMARY:U S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1159,7 +565,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fe4b38bb8267183d6c9e6f49b0d9da2bbb30fba5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T133000
 DTEND;TZID=Europe/Amsterdam:20261203T143000
 SUMMARY:A S:A C:A S:7.5 SS:6.5 CS:7.5
@@ -1168,7 +574,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e80c57b95ad42436fb5a678b68bf04ca2d65f06b@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T143000
 DTEND;TZID=Europe/Amsterdam:20261203T153000
 SUMMARY:K S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1177,7 +583,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f85e95943f09186eb7626ad7d029fe55a1b9c08f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261203T153000
 DTEND;TZID=Europe/Amsterdam:20261203T163000
 SUMMARY:S S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -1186,7 +592,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2287de319304b551d9425d42c109f5316d1aac5f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T003100
 DTEND;TZID=Europe/Amsterdam:20261204T023100
 SUMMARY:L S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -1195,7 +601,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b39cf9036b4fd74de739bc88d0fbd4d71afb19db@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T083200
 DTEND;TZID=Europe/Amsterdam:20261204T093200
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1204,7 +610,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d33d5b4a7888bc2283dc4b7846a0b89d931f2890@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T093200
 DTEND;TZID=Europe/Amsterdam:20261204T103100
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1213,7 +619,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:429fe243da80bb91ea6dd3efc155e118cd54f17f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T103100
 DTEND;TZID=Europe/Amsterdam:20261204T113100
 SUMMARY:A S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1222,7 +628,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ac4f5c59473502cb97d20213481f69ad9aa051aa@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T113100
 DTEND;TZID=Europe/Amsterdam:20261204T123000
 SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-0.5
@@ -1231,7 +637,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c07fd7fbe09e21ea1efde9abb32a4f851eb79ab9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T133000
 DTEND;TZID=Europe/Amsterdam:20261204T143000
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1240,7 +646,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f091e3cc80907cbf2e464e1002bdd8ca38be1e21@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T143000
 DTEND;TZID=Europe/Amsterdam:20261204T152900
 SUMMARY:U S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -1249,7 +655,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7103d14e3454f89eed4259165a108dcec2517f13@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T152900
 DTEND;TZID=Europe/Amsterdam:20261204T162900
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1258,7 +664,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2230795c53db037aa58f80c899416b9173b23952@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T162900
 DTEND;TZID=Europe/Amsterdam:20261204T183000
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1267,7 +673,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8bf93d62b81a8591be58414a70218ec2130fb5d9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T183000
 DTEND;TZID=Europe/Amsterdam:20261204T203000
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1276,7 +682,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9b273987f9a0caec4235ed4a95d4eac3377944dd@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T203000
 DTEND;TZID=Europe/Amsterdam:20261204T223100
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1285,7 +691,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:71cb77069266563d36d1ad8674bdbe92ec6f7bb8@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261204T223100
 DTEND;TZID=Europe/Amsterdam:20261205T003100
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1294,7 +700,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e534586d7077c6a760b9f39cee5189c1d8b6d48a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T043200
 DTEND;TZID=Europe/Amsterdam:20261205T063300
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1303,7 +709,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:baa7ad4d90e33d148777ee312bd805e19b475034@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T063300
 DTEND;TZID=Europe/Amsterdam:20261205T083300
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1312,7 +718,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:24c8e220bb6952ec9ec0ad59abcc2022f3173ca1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T083300
 DTEND;TZID=Europe/Amsterdam:20261205T093300
 SUMMARY:K S:N C:A S:0.5 SS:-1.5 CS:0.5
@@ -1321,7 +727,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:da6be78d8bdcef54cd013a7ab9029f1c6935c91a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T103200
 DTEND;TZID=Europe/Amsterdam:20261205T113100
 SUMMARY:R S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -1330,7 +736,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:46c1ff77e09a7f5498a6525b1e727080b68a2a1e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T133000
 DTEND;TZID=Europe/Amsterdam:20261205T143000
 SUMMARY:L S:A C:A S:4.5 SS:2.5 CS:4.5
@@ -1339,7 +745,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:61c573cb393609d9ce85ad9c10eb2f6ab4420e10@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T152900
 DTEND;TZID=Europe/Amsterdam:20261205T162900
 SUMMARY:K S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -1348,7 +754,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3b4cc6aa2792cc35abd72c1d6445e22752fe43b0@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T162900
 DTEND;TZID=Europe/Amsterdam:20261205T182900
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1357,7 +763,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d1fd267767755dcd83a1c1f73d940c2924dfddae@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261205T182900
 DTEND;TZID=Europe/Amsterdam:20261205T203000
 SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1366,7 +772,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a3d5c24e5fb179201336e116f73c31896181c661@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T023200
 DTEND;TZID=Europe/Amsterdam:20261206T043300
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1375,7 +781,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8d169e9360e6314feda754358bbcb853879c6109@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T043300
 DTEND;TZID=Europe/Amsterdam:20261206T063400
 SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1384,7 +790,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5655a21567b9a2b17191631e067d74cddafd6e99@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T063400
 DTEND;TZID=Europe/Amsterdam:20261206T083400
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1393,7 +799,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:30815c3a3d00c20ee614b555241bb3b32757daf4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T083400
 DTEND;TZID=Europe/Amsterdam:20261206T093400
 SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1402,7 +808,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c2250fb2a1c497616f87d461a5fa67eaff42d25d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T113200
 DTEND;TZID=Europe/Amsterdam:20261206T123100
 SUMMARY:A S:A C:A S:5.5 SS:5.5 CS:6.5
@@ -1411,7 +817,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3676b82b40612e99138dae3f1c8eeeeb3f9f6cff@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T123100
 DTEND;TZID=Europe/Amsterdam:20261206T133100
 SUMMARY:K S:N C:A S:0.5 SS:-0.5 CS:1.5
@@ -1420,7 +826,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4ec3d0c7caf9fb8e01e747e4f9a6fc15e00cc7e0@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T143000
 DTEND;TZID=Europe/Amsterdam:20261206T152900
 SUMMARY:R S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -1429,7 +835,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae93a521e65a6c5fd99a824824eebd63d76f77e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T152900
 DTEND;TZID=Europe/Amsterdam:20261206T162800
 SUMMARY:U S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -1438,7 +844,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:669fbffead466b76fa26a125fcd6021324a2faa6@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261206T223100
 DTEND;TZID=Europe/Amsterdam:20261207T003200
 SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1447,7 +853,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2bec15f50cc8ea78003768ac26e060fb5f9f396d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T003200
 DTEND;TZID=Europe/Amsterdam:20261207T023300
 SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1456,7 +862,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2de449c40c54085a2c768344a3e95686260dcc07@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T023300
 DTEND;TZID=Europe/Amsterdam:20261207T043400
 SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1465,7 +871,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8275b5d3c6068598961423e5379bcb39cfab1775@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T043400
 DTEND;TZID=Europe/Amsterdam:20261207T063500
 SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1474,7 +880,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4606dc29b02702b418f2f235a70c13a3eef45b58@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T093500
 DTEND;TZID=Europe/Amsterdam:20261207T103400
 SUMMARY:K S:N C:A S:1.5 SS:-0.5 CS:1.5
@@ -1483,7 +889,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:90ebcf20b148d9437df7c23af6d19aea7f4b26eb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T113300
 DTEND;TZID=Europe/Amsterdam:20261207T123200
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:2.5
@@ -1492,7 +898,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:305dffdbef6c93740640f9d87c0aec68bc599578@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T133100
 DTEND;TZID=Europe/Amsterdam:20261207T143000
 SUMMARY:C S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1501,7 +907,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1c4d5c5aa139ffd4861253e8fc98fe0bbe407d43@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T143000
 DTEND;TZID=Europe/Amsterdam:20261207T152900
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1510,7 +916,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:338ff4df61d1397fae4ab21f1299d82b0710eb77@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T182900
 DTEND;TZID=Europe/Amsterdam:20261207T203000
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1519,7 +925,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:13838cf53d10db83f4a29a88f615b6a9b80ca70c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T203000
 DTEND;TZID=Europe/Amsterdam:20261207T223100
 SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1528,7 +934,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:24d7e91695720053462ae664ba9899e755d88acf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261207T223100
 DTEND;TZID=Europe/Amsterdam:20261208T003200
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1537,7 +943,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4c609252ebf271b95111f5c5fed38d643fb6950f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T083700
 DTEND;TZID=Europe/Amsterdam:20261208T093600
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1546,7 +952,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f9fd2f4bda764a16641717241bca122dc956d643@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T093600
 DTEND;TZID=Europe/Amsterdam:20261208T103500
 SUMMARY:U S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -1555,7 +961,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:149c28d3b6506e537a2235bf77f6c759274de999@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T103500
 DTEND;TZID=Europe/Amsterdam:20261208T113300
 SUMMARY:C S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -1564,7 +970,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a2ba3cfe5c4ee8521687a5a2d7aa862666fd9b8c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T123200
 DTEND;TZID=Europe/Amsterdam:20261208T133100
 SUMMARY:A S:A C:A S:3.5 SS:3.5 CS:4.5
@@ -1573,7 +979,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b26fe959138279e8370c8cb8e64ab3ae8a6bbfae@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T133100
 DTEND;TZID=Europe/Amsterdam:20261208T143000
 SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-1.5
@@ -1582,7 +988,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:350f4a156919c410ee1226057425716ce1adfa8b@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T143000
 DTEND;TZID=Europe/Amsterdam:20261208T152900
 SUMMARY:S S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1591,7 +997,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8dc489ca70ffab732577e188be30bec99a2c2edf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T152900
 DTEND;TZID=Europe/Amsterdam:20261208T162800
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1600,7 +1006,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c024175cc4d901e431372420c77fe79ef70fb083@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T162800
 DTEND;TZID=Europe/Amsterdam:20261208T182900
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1609,7 +1015,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bcc7c9125ec6c77700bd673951ee468bcf14f29d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T182900
 DTEND;TZID=Europe/Amsterdam:20261208T203000
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1618,7 +1024,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e2a0428fffe6d433fa3a742208d8cfa5636580b9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261208T203000
 DTEND;TZID=Europe/Amsterdam:20261208T223100
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1627,7 +1033,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:465a8686e13841174aaa4e61f48dd80a47a4b794@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T023400
 DTEND;TZID=Europe/Amsterdam:20261209T043500
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1636,7 +1042,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:89229d3a7d61cea828549480e9129dac03095ab5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T043500
 DTEND;TZID=Europe/Amsterdam:20261209T063700
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1645,7 +1051,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:bc86d499b586bb571182523a577b330854df4889@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T063700
 DTEND;TZID=Europe/Amsterdam:20261209T083800
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -1654,7 +1060,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8e64fddb1de05dadadb703745ffe47ad8ba46bcd@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T093700
 DTEND;TZID=Europe/Amsterdam:20261209T103500
 SUMMARY:A S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -1663,7 +1069,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e220e459f5efa7e0f8c6dd94d0094c5502300941@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T103500
 DTEND;TZID=Europe/Amsterdam:20261209T113400
 SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -1672,7 +1078,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eaeda10d46fa20abd86d7c3759f8ee70184d3192@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T113400
 DTEND;TZID=Europe/Amsterdam:20261209T123300
 SUMMARY:S S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1681,7 +1087,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:687a32dbe31437eb20cdf86431fc50b4371b995c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261209T123300
 DTEND;TZID=Europe/Amsterdam:20261209T133100
 SUMMARY:R S:N C:A S:1.5 SS:-0.5 CS:1.5
@@ -1690,7 +1096,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4a44b432a952bef3bed6389435fe9e8ecdf02a2e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T003300
 DTEND;TZID=Europe/Amsterdam:20261210T023500
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1699,7 +1105,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e702de37cfbd15697f459b34c36df028873a39f8@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T023500
 DTEND;TZID=Europe/Amsterdam:20261210T043600
 SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1708,7 +1114,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:db2385e2806222b5efa110c964b32d8e5fa307f3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T043600
 DTEND;TZID=Europe/Amsterdam:20261210T063800
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1717,7 +1123,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec7c5715b2e9f43ff46ca75e25bb9636143d8b06@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T083900
 DTEND;TZID=Europe/Amsterdam:20261210T093800
 SUMMARY:S S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1726,7 +1132,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4910e1627764495780944691ffb594240bcfe042@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T093800
 DTEND;TZID=Europe/Amsterdam:20261210T103600
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1735,7 +1141,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:823ee15b0802ba25d63e985195e48769ba5b23df@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T103600
 DTEND;TZID=Europe/Amsterdam:20261210T113500
 SUMMARY:U S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -1744,7 +1150,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7ed774de642d68873aada4bdfff3d7fe8411e50d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T133200
 DTEND;TZID=Europe/Amsterdam:20261210T143000
 SUMMARY:A S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -1753,7 +1159,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8f5c27d873414195508841c8fd311abdc8fc930c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T143000
 DTEND;TZID=Europe/Amsterdam:20261210T152900
 SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -1762,7 +1168,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7c6a447455079e17701e11378ea40ddc5109b157@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T152900
 DTEND;TZID=Europe/Amsterdam:20261210T162700
 SUMMARY:S S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1771,7 +1177,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8b7bbbbdeb0e5d798af0815b01b04e448ed8676c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T203000
 DTEND;TZID=Europe/Amsterdam:20261210T223200
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1780,7 +1186,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:266821193981474f5dad7249ce9ff13a78a8af39@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261210T223200
 DTEND;TZID=Europe/Amsterdam:20261211T003400
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1789,7 +1195,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5b784fdc9f672afd620bd7787f97f5ac0074b1ea@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T003400
 DTEND;TZID=Europe/Amsterdam:20261211T023500
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1798,7 +1204,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a4455fd19cc8b062238e71acd879251649281e5a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T023500
 DTEND;TZID=Europe/Amsterdam:20261211T043700
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1807,7 +1213,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c9f496346091e2e19160c51734e6bd744fa49c6@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T093900
 DTEND;TZID=Europe/Amsterdam:20261211T103700
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1816,7 +1222,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c36b233e3be3aa942437736d29f648fd38d06227@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T103700
 DTEND;TZID=Europe/Amsterdam:20261211T113500
 SUMMARY:A S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -1825,7 +1231,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5eb135beaf386719e2c269be8766e16c5a80511a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T113500
 DTEND;TZID=Europe/Amsterdam:20261211T123400
 SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:2.5
@@ -1834,7 +1240,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b0fe1837858f39538ebf8ba805807c9f594bd1a6@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T133200
 DTEND;TZID=Europe/Amsterdam:20261211T143000
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1843,7 +1249,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:83629233b5db2a11b951b11ef6c835ff748cffcc@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T143000
 DTEND;TZID=Europe/Amsterdam:20261211T152900
 SUMMARY:U S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -1852,7 +1258,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6edd64a97ea614817ee81361a0221c192d1311d7@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T162700
 DTEND;TZID=Europe/Amsterdam:20261211T182900
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1861,7 +1267,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8683743a51b9bca71d63ff83f1f51834095ce0e5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T182900
 DTEND;TZID=Europe/Amsterdam:20261211T203100
 SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1870,7 +1276,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:71ddaeb453853f017e64048a863436c4a03d7842@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261211T203100
 DTEND;TZID=Europe/Amsterdam:20261211T223200
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -1879,7 +1285,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:63eb863fa1838668e7f9581487be86fe336c76bc@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T063900
 DTEND;TZID=Europe/Amsterdam:20261212T084100
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -1888,7 +1294,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c3001925e97bf6d83f9dbdf34a96c1c9aa0e1912@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T084100
 DTEND;TZID=Europe/Amsterdam:20261212T093900
 SUMMARY:K S:N C:A S:-0.5 SS:-2.5 CS:-0.5
@@ -1897,7 +1303,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f29567f30e923c5f2068ff1a4c8722ffd25ead7e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T103800
 DTEND;TZID=Europe/Amsterdam:20261212T113600
 SUMMARY:R S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -1906,7 +1312,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:85a46ec6308c3bbab8dd63b53e7d2a3136200ab5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T113600
 DTEND;TZID=Europe/Amsterdam:20261212T123400
 SUMMARY:U S:A C:A S:0.5 SS:1.5 CS:1.5
@@ -1915,7 +1321,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:65fb4bf2f90808c9c32769b7277c70b6cfc6a6c1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T133200
 DTEND;TZID=Europe/Amsterdam:20261212T143000
 SUMMARY:L S:A C:A S:3.5 SS:1.5 CS:3.5
@@ -1924,7 +1330,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:00f32e82b17675e2649e32b8659cb74a53581fbb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T152900
 DTEND;TZID=Europe/Amsterdam:20261212T162700
 SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -1933,7 +1339,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:084ac0e0d091534240ab128a9459d2f959e8357c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T162700
 DTEND;TZID=Europe/Amsterdam:20261212T182900
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1942,7 +1348,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:834add37ca7b8a45964bcdc6ae10d1ca05482e10@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261212T182900
 DTEND;TZID=Europe/Amsterdam:20261212T203100
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -1951,7 +1357,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f9f9fab0e240d1c007f70c07188a14fd7c69b0f6@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T023600
 DTEND;TZID=Europe/Amsterdam:20261213T043800
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1960,7 +1366,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e7f2296bcaf122bea6c7798c79f320dc5feb476c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T043800
 DTEND;TZID=Europe/Amsterdam:20261213T064000
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -1969,7 +1375,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2948ba63a404985c12364dfdde0ccb48e9a626a0@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T064000
 DTEND;TZID=Europe/Amsterdam:20261213T084200
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -1978,7 +1384,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:676319fb626df3541ffc63fce06bbb2a612d8a11@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T113600
 DTEND;TZID=Europe/Amsterdam:20261213T123500
 SUMMARY:A S:A C:A S:7.5 SS:7.5 CS:8.5
@@ -1987,7 +1393,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:becb78754c9f3b3e6f8484b316c7bb6bf7bf2ddf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T123500
 DTEND;TZID=Europe/Amsterdam:20261213T133300
 SUMMARY:K S:A C:A S:2.5 SS:1.5 CS:3.5
@@ -1996,7 +1402,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e1baa68f20a760aff5ca0d630abdf2b099b95f39@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T143100
 DTEND;TZID=Europe/Amsterdam:20261213T152900
 SUMMARY:R S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2005,7 +1411,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:52c71061ad9cb1291f1d4bc118b4deefd8cc5420@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261213T152900
 DTEND;TZID=Europe/Amsterdam:20261213T162700
 SUMMARY:U S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2014,7 +1420,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:40afb7c602d243413fe6677d6ce377c79c170d3f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T023700
 DTEND;TZID=Europe/Amsterdam:20261214T043900
 SUMMARY:L S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -2023,7 +1429,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ec7db31bdb00c92818dcbfafd1b6e05b5facdd60@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T094100
 DTEND;TZID=Europe/Amsterdam:20261214T103900
 SUMMARY:K S:N C:A S:-1.5 SS:-3.5 CS:-1.5
@@ -2032,7 +1438,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1c34f6ba658937f92b4a428ec57c2ab71a6c1467@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T113700
 DTEND;TZID=Europe/Amsterdam:20261214T123500
 SUMMARY:R S:N C:A S:-1.5 SS:-1.5 CS:-0.5
@@ -2041,7 +1447,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:00f6cea590004a2ef1f3b0fae946cf7c1936966d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T123500
 DTEND;TZID=Europe/Amsterdam:20261214T133300
 SUMMARY:U S:A C:A S:-0.5 SS:0.5 CS:0.5
@@ -2050,7 +1456,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e68c94dad14affdae9695a21a222c4a9b3873e07@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T133300
 DTEND;TZID=Europe/Amsterdam:20261214T143100
 SUMMARY:C S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -2059,7 +1465,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c774060a0a0baa2baac4a664719ad2ab312be62@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T143100
 DTEND;TZID=Europe/Amsterdam:20261214T152900
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2068,7 +1474,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:20e5ef75a6c3986df4895e201da838f74f59e3a5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T162700
 DTEND;TZID=Europe/Amsterdam:20261214T182900
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2077,7 +1483,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:657acc19c21d5d965b0fb8611277248f1daae4bd@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T182900
 DTEND;TZID=Europe/Amsterdam:20261214T203100
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2086,7 +1492,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4e0b251174e3a4f83240445fed0fb60233108c08@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T203100
 DTEND;TZID=Europe/Amsterdam:20261214T223300
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2095,7 +1501,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e0d87cf9ffd36f1b0970a32dc072030b906b7c90@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261214T223300
 DTEND;TZID=Europe/Amsterdam:20261215T003500
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2104,7 +1510,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f161a499abf24b624954e23d9a297bb7e98f3717@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T003500
 DTEND;TZID=Europe/Amsterdam:20261215T023800
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2113,7 +1519,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8a4609c410202c6fa2686a6bd3a97c587063e324@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T064200
 DTEND;TZID=Europe/Amsterdam:20261215T084400
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2122,7 +1528,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:99b9be0efb4fdd693524dda67ca2e52c00814ff7@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T084400
 DTEND;TZID=Europe/Amsterdam:20261215T094200
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2131,7 +1537,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:2df4f174d84ed69ed35a8c24c0735940ee1e4b7f@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T094200
 DTEND;TZID=Europe/Amsterdam:20261215T104000
 SUMMARY:U S:N C:A S:0.5 SS:-0.5 CS:0.5
@@ -2140,7 +1546,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:739020f40955e35298c2461e7acd11c9b025ae76@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T104000
 DTEND;TZID=Europe/Amsterdam:20261215T113800
 SUMMARY:C S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2149,7 +1555,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e8b88d63cc92b0f419aa24bf1badcaabdb6fbb24@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T123600
 DTEND;TZID=Europe/Amsterdam:20261215T133300
 SUMMARY:A S:A C:A S:4.5 SS:4.5 CS:5.5
@@ -2158,7 +1564,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:926ae2b24b4faff81453841b69a5c53b8626b27c@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T133300
 DTEND;TZID=Europe/Amsterdam:20261215T143100
 SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -2167,7 +1573,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fb09d20cb3bc6d05a9bf5f7e3675c39c04a2dcce@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T143100
 DTEND;TZID=Europe/Amsterdam:20261215T152900
 SUMMARY:S S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2176,7 +1582,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:55f7792b03e305de6bbea3ec54b0c35b70939b43@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T152900
 DTEND;TZID=Europe/Amsterdam:20261215T162700
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2185,7 +1591,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7ee83b5dcc037e636ff7d0fee2a5bda24d5700e1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T162700
 DTEND;TZID=Europe/Amsterdam:20261215T182900
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2194,7 +1600,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7b938cef295c86ea8560cc42be6b63c5c594e0b4@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T182900
 DTEND;TZID=Europe/Amsterdam:20261215T203100
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2203,7 +1609,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cebcb451476cdd2c13a386976a8c26d50a669bcb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261215T203100
 DTEND;TZID=Europe/Amsterdam:20261215T223400
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -2212,7 +1618,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:377916d1cc7ea06912c53575a972ff16ce71d4d9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T044000
 DTEND;TZID=Europe/Amsterdam:20261216T064300
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2221,7 +1627,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f459c124e0754bcfe3483c08efcab5daaa02a22a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T064300
 DTEND;TZID=Europe/Amsterdam:20261216T084500
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2230,7 +1636,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5dad3d29ef38f36211e659f3a7df4c05f9f2d859@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T094300
 DTEND;TZID=Europe/Amsterdam:20261216T104000
 SUMMARY:A S:A C:A S:4.5 SS:3.5 CS:4.5
@@ -2239,7 +1645,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1fe44507bf924f273631bd88ba7138e249890279@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T104000
 DTEND;TZID=Europe/Amsterdam:20261216T113800
 SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -2248,7 +1654,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6b827158339be92344f4cf7f9b1a17daf8a47826@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T113800
 DTEND;TZID=Europe/Amsterdam:20261216T123600
 SUMMARY:S S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2257,7 +1663,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1d98046eb3e1784bafdd08a88d2f04cf4bb6dc76@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T123600
 DTEND;TZID=Europe/Amsterdam:20261216T133400
 SUMMARY:R S:N C:A S:-0.5 SS:-2.5 CS:-0.5
@@ -2266,7 +1672,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:098ecd88bd36e88d2efe9f793b807ff9f491036e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T133400
 DTEND;TZID=Europe/Amsterdam:20261216T143200
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -2275,7 +1681,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:75edc0b98f33f815cd0b1f515df35570c2865de1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261216T162700
 DTEND;TZID=Europe/Amsterdam:20261216T182900
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -2284,7 +1690,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:aec736d1ea834a73c495214c1ed79f94ac7c2c0e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T003600
 DTEND;TZID=Europe/Amsterdam:20261217T023900
 SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2293,7 +1699,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b174bd49226af34608db93b587064a81e977963b@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T023900
 DTEND;TZID=Europe/Amsterdam:20261217T044100
 SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2302,7 +1708,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:acd0e0a2536d912ced48b390007f9aaea9eab3d9@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T044100
 DTEND;TZID=Europe/Amsterdam:20261217T064300
 SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2311,7 +1717,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0e86bfd772540dbe1ca1ad6edf9814479cdc8280@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T064300
 DTEND;TZID=Europe/Amsterdam:20261217T084600
 SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
@@ -2320,7 +1726,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0babe1f4da4e2077e8d7124e76a7507f44dd22b0@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T084600
 DTEND;TZID=Europe/Amsterdam:20261217T094300
 SUMMARY:S S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -2329,7 +1735,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:540ef2fa8ed30884b1df6241a8d15a4ba4035c99@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T094300
 DTEND;TZID=Europe/Amsterdam:20261217T104100
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2338,7 +1744,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7aa9d8bf83d4fe1176ece686925a7821dd25f652@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T104100
 DTEND;TZID=Europe/Amsterdam:20261217T113900
 SUMMARY:U S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2347,7 +1753,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd7bc583fcf4a534c2168ab9c26557548564c9e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T133400
 DTEND;TZID=Europe/Amsterdam:20261217T143200
 SUMMARY:A S:A C:A S:6.5 SS:5.5 CS:6.5
@@ -2356,7 +1762,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:a58edcb6e2ea0cc3406523ae81ddfa51db1be114@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T143200
 DTEND;TZID=Europe/Amsterdam:20261217T153000
 SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -2365,7 +1771,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:cace0f7dca9a4961fa3b06c6137f8bf7564b36c5@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T153000
 DTEND;TZID=Europe/Amsterdam:20261217T162700
 SUMMARY:S S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -2374,7 +1780,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d29bfaaa494e60756c6afbb9951cb994d52e9787@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T203200
 DTEND;TZID=Europe/Amsterdam:20261217T223400
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2383,7 +1789,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:40bb192a2cfd39840befb05d915cb19686695545@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261217T223400
 DTEND;TZID=Europe/Amsterdam:20261218T003700
 SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2392,7 +1798,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:d03ff3dda6032ca29c83dee6a38d94a52360d86d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T003700
 DTEND;TZID=Europe/Amsterdam:20261218T023900
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -2401,7 +1807,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7cbb84c4eca69c062954f001782a524c64a2973e@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T084600
 DTEND;TZID=Europe/Amsterdam:20261218T094400
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2410,7 +1816,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:c46c810e981bda2b57e03f8b34be0ddce8c5131a@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T094400
 DTEND;TZID=Europe/Amsterdam:20261218T104200
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2419,7 +1825,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:62bd1437b8cc835f0888b60d04ef60dd289ebe71@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T104200
 DTEND;TZID=Europe/Amsterdam:20261218T113900
 SUMMARY:A S:A C:A S:3.5 SS:2.5 CS:3.5
@@ -2428,7 +1834,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ca5ce4e5583031f1250c1f4cad8ca79442c97da3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T113900
 DTEND;TZID=Europe/Amsterdam:20261218T123700
 SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-0.5
@@ -2437,7 +1843,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0422d166ab1013d5d01ace8803ce7cab8b5b2587@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T133500
 DTEND;TZID=Europe/Amsterdam:20261218T143200
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2446,7 +1852,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:4a47153562af6544086b2b5594f6a5acc87b8d94@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T143200
 DTEND;TZID=Europe/Amsterdam:20261218T153000
 SUMMARY:U S:N C:A S:-0.5 SS:-1.5 CS:-0.5
@@ -2455,7 +1861,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:1df1358443a976413ae17f1da3851ce7f9ca00d2@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T153000
 DTEND;TZID=Europe/Amsterdam:20261218T162800
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2464,7 +1870,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:584721fd59f7d695b9a1c59ff057fa4ce4c867e3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T162800
 DTEND;TZID=Europe/Amsterdam:20261218T183000
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2473,7 +1879,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:6257d7625cfd0569f6e69440db894c9b69b561c1@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T183000
 DTEND;TZID=Europe/Amsterdam:20261218T203200
 SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2482,7 +1888,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:b490dae209e5238f14a566deb30dd419aa23333d@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T203200
 DTEND;TZID=Europe/Amsterdam:20261218T223500
 SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
@@ -2491,7 +1897,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fe494509b9d59334ee134058f977dc6e933ce7d8@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261218T223500
 DTEND;TZID=Europe/Amsterdam:20261219T003700
 SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
@@ -2500,7 +1906,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:47cc03ac71c1f1102f0e92109d58309dd58757cb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T044200
 DTEND;TZID=Europe/Amsterdam:20261219T064500
 SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2509,7 +1915,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:83c1f202f67f84ad9e510c63d30fee9f673d9057@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T064500
 DTEND;TZID=Europe/Amsterdam:20261219T084700
 SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
@@ -2518,7 +1924,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:634a223df04fc588d71d6bde43ebb0ab4196b923@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T084700
 DTEND;TZID=Europe/Amsterdam:20261219T094500
 SUMMARY:K S:N C:A S:1.5 SS:-0.5 CS:1.5
@@ -2527,7 +1933,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0a76034d01afa06c0445299384783540d1e4c7db@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T104200
 DTEND;TZID=Europe/Amsterdam:20261219T114000
 SUMMARY:R S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -2536,7 +1942,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:19cc81588e13a5aafa6280d00cf589ba6e0665bb@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T133500
 DTEND;TZID=Europe/Amsterdam:20261219T143300
 SUMMARY:L S:A C:A S:5.5 SS:3.5 CS:5.5
@@ -2545,7 +1951,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:88b6fe89b12e06c2a766fceaa0c4f32e10266ebf@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T153000
 DTEND;TZID=Europe/Amsterdam:20261219T162800
 SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:1.5
@@ -2554,7 +1960,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e57717c223ca863a8a1f5f1b342c9938ec324d92@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261219T162800
 DTEND;TZID=Europe/Amsterdam:20261219T183000
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
@@ -2563,7 +1969,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:88011f60a06ed5ea6801632eedd631a991eadd82@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261220T024000
 DTEND;TZID=Europe/Amsterdam:20261220T044300
 SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2572,7 +1978,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5235370b0574b1d1ff342c679ebac46f4e7c11ca@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261220T044300
 DTEND;TZID=Europe/Amsterdam:20261220T064500
 SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
@@ -2581,11 +1987,596 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:0fbaac1ed83a4e87a1d21ad5c176bf8965f548e3@muhurat-ams
-DTSTAMP:20261120T080040
+DTSTAMP:20261127T080044
 DTSTART;TZID=Europe/Amsterdam:20261220T064500
 DTEND;TZID=Europe/Amsterdam:20261220T084800
 SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
 DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Revati / Meena\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b34260958e28f715da0d2241b3c20270f952dbee@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T084800
+DTEND;TZID=Europe/Amsterdam:20261220T094500
+SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:aaddb6609786ba6c4f7cef025e8a762658d0ab2d@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T114000
+DTEND;TZID=Europe/Amsterdam:20261220T123800
+SUMMARY:A S:A C:A S:4.5 SS:4.5 CS:5.5
+DESCRIPTION:BaseScore: 4.5 (Chogh:3\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: Yes\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\, Abhijit Muhurat\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:052ef2c660b0075669c5ae42f5ebe6080684d7e2@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T123800
+DTEND;TZID=Europe/Amsterdam:20261220T133600
+SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: 0.5\nAbhijit: Yes\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Abhijit Muhurat\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bdede831412a6338a884eea0e57b4bac74fe0bc0@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T143300
+DTEND;TZID=Europe/Amsterdam:20261220T153100
+SUMMARY:R S:N C:A S:-0.5 SS:-1.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:01441da408ed44383529882f5bdb9684ad164b5d@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T153100
+DTEND;TZID=Europe/Amsterdam:20261220T162800
+SUMMARY:U S:N C:A S:0.5 SS:-0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:954822c891c1dc0a5edb916b4de60eea9048d86e@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261220T223600
+DTEND;TZID=Europe/Amsterdam:20261221T003800
+SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:272892ee209c1f51ce1a3b3466b5895d4b40385f@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T003800
+DTEND;TZID=Europe/Amsterdam:20261221T024100
+SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:31bd97105fa380d5c0566a139507470370c8c122@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T024100
+DTEND;TZID=Europe/Amsterdam:20261221T044300
+SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4a7c97a093166853c04d4e1a4fb2a26b3f3f17ac@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T044300
+DTEND;TZID=Europe/Amsterdam:20261221T064600
+SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ashwini / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bc8eb1847c9bb15b46e63ab0f726347b911f9d9d@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T094600
+DTEND;TZID=Europe/Amsterdam:20261221T104300
+SUMMARY:K S:N C:A S:-0.5 SS:-2.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd5d654e3d1b221a262d891476a15b63a035685@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T114100
+DTEND;TZID=Europe/Amsterdam:20261221T123900
+SUMMARY:R S:N C:A S:-0.5 SS:-0.5 CS:0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 0.5\nAbhijit: Yes\nTransit: Krittika / Mesha\nStart: Avoid\nContinue: Allowed\nTags: Abhijit Muhurat\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:21120db6ded8630de4ca546ee16c799a1fb6e6d5@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T123900
+DTEND;TZID=Europe/Amsterdam:20261221T133600
+SUMMARY:U S:A C:A S:0.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: Yes\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f5f044134540ec393a9a9c4f9cf7375f09ced5fc@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T133600
+DTEND;TZID=Europe/Amsterdam:20261221T143400
+SUMMARY:C S:A C:A S:2.5 SS:1.5 CS:2.5
+DESCRIPTION:BaseScore: 2.5 (Chogh:1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:09fc6ce6026a0b7efb311fa1ec33f2ce98ac9bb0@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T143400
+DTEND;TZID=Europe/Amsterdam:20261221T153100
+SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6d956239ccc0cd2a7c66564380549579b4fd81ab@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T183100
+DTEND;TZID=Europe/Amsterdam:20261221T203400
+SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6a307375f92150c784e252df3ec9bb79fac6d24b@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T203400
+DTEND;TZID=Europe/Amsterdam:20261221T223600
+SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2c259b9088483d101067ac32e3e09db9481217d9@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261221T223600
+DTEND;TZID=Europe/Amsterdam:20261222T003900
+SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:473d3fde529b5535566e478864a8cde0e65b8a9b@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T003900
+DTEND;TZID=Europe/Amsterdam:20261222T024100
+SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Krittika / Mesha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:04e3c13116efaea490b728c62a0c0624dc562773@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T094600
+DTEND;TZID=Europe/Amsterdam:20261222T104400
+SUMMARY:U S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:-1\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9eb4a55fd4fb55d76ababc7b58d05f1aa92db9bd@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T104400
+DTEND;TZID=Europe/Amsterdam:20261222T114100
+SUMMARY:C S:A C:A S:5.5 SS:4.5 CS:5.5
+DESCRIPTION:BaseScore: 5.5 (Chogh:1\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:66d19ceaf189fd108625725bf09cf1c6bb05d983@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T123900
+DTEND;TZID=Europe/Amsterdam:20261222T133700
+SUMMARY:A S:A C:A S:7.5 SS:7.5 CS:8.5
+DESCRIPTION:BaseScore: 7.5 (Chogh:3\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 7.5\nContinueScore: 8.5\nAbhijit: Yes\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\, Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:31b47190335ed4f905e0613ec6799c54ca42ae13@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T133700
+DTEND;TZID=Europe/Amsterdam:20261222T143400
+SUMMARY:K S:A C:A S:2.5 SS:1.5 CS:2.5
+DESCRIPTION:BaseScore: 2.5 (Chogh:-2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e02cd60838e58534be233e691378d2af9c90b0@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T143400
+DTEND;TZID=Europe/Amsterdam:20261222T153200
+SUMMARY:S S:A C:A S:6.5 SS:5.5 CS:6.5
+DESCRIPTION:BaseScore: 6.5 (Chogh:2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 5.5\nContinueScore: 6.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0110e5ef0a2b81873017a6725fefbb872d325f56@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261222T183200
+DTEND;TZID=Europe/Amsterdam:20261222T203400
+SUMMARY:L S:A C:A S:6.5 SS:5.5 CS:6.5
+DESCRIPTION:BaseScore: 6.5 (Chogh:2\, Tara:2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 5.5\nContinueScore: 6.5\nAbhijit: No\nTransit: Rohini / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2048db8fb2ea01ea08f23b73859dfb6bd9042127@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T094700
+DTEND;TZID=Europe/Amsterdam:20261223T104400
+SUMMARY:A S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:3\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2bf288c9499e5aed9e7a08c3d0874657ce4ca65a@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T104400
+DTEND;TZID=Europe/Amsterdam:20261223T114200
+SUMMARY:K S:N C:A S:-1.5 SS:-2.5 CS:-1.5
+DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a3cb55c846806a2f8d6c2c5e04d9b851e0fa387b@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T114200
+DTEND;TZID=Europe/Amsterdam:20261223T124000
+SUMMARY:S S:A C:A S:2.5 SS:1.5 CS:2.5
+DESCRIPTION:BaseScore: 2.5 (Chogh:2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3966cea7978e0c0fa76229737c28b4ae427f6bd4@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T124000
+DTEND;TZID=Europe/Amsterdam:20261223T133700
+SUMMARY:R S:N C:A S:-1.5 SS:-3.5 CS:-1.5
+DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -3.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Avoid\nContinue: Allowed\nTags: Vaar Vela\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3daa09c3181752321374c2fe5799801c17a789c4@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T133700
+DTEND;TZID=Europe/Amsterdam:20261223T143500
+SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-1\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:a54b133ffa28970b5ab0759fb064aea2f98c5cd0@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T143500
+DTEND;TZID=Europe/Amsterdam:20261223T153200
+SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:1\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1b06c1522688489f8e5e4968b8aa57254dedb8@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T163000
+DTEND;TZID=Europe/Amsterdam:20261223T183200
+SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-1\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8e946dd9ac720607b826c0fbbcdddb3f38696231@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261223T223700
+DTEND;TZID=Europe/Amsterdam:20261224T004000
+SUMMARY:C S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:1\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6dec9f3cd15dcdceab4fccbe60b2afa4aa496040@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T004000
+DTEND;TZID=Europe/Amsterdam:20261224T024200
+SUMMARY:R S:A C:A S:-1.5 SS:-1.5 CS:-1.5
+DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:524e478f57887ae938f956eed6a466b15e04fd0c@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T024200
+DTEND;TZID=Europe/Amsterdam:20261224T044500
+SUMMARY:K S:A C:A S:-1.5 SS:-1.5 CS:-1.5
+DESCRIPTION:BaseScore: -1.5 (Chogh:-2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -1.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ad250e5f20132183104ff2a65b36a0ba476377d4@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T044500
+DTEND;TZID=Europe/Amsterdam:20261224T064700
+SUMMARY:L S:A C:A S:2.5 SS:1.5 CS:2.5
+DESCRIPTION:BaseScore: 2.5 (Chogh:2\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:537abf99b385201ae65f538ca05133964092bdc4@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T064700
+DTEND;TZID=Europe/Amsterdam:20261224T085000
+SUMMARY:U S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-1\, Tara:-2\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Mrigashira / Vrishabha\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b5f8edaec21fa8b61e77e66e1ea4577bf3ab638e@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T085000
+DTEND;TZID=Europe/Amsterdam:20261224T094700
+SUMMARY:S S:A C:A S:4.5 SS:3.5 CS:4.5
+DESCRIPTION:BaseScore: 4.5 (Chogh:2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 3.5\nContinueScore: 4.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:e8e7ca51ffbeab4fc70fe046b34eb93f9bd76887@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T094700
+DTEND;TZID=Europe/Amsterdam:20261224T104500
+SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ee5d9ddccfba7394f1ef24d52c52c5849ebf0a52@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T104500
+DTEND;TZID=Europe/Amsterdam:20261224T114200
+SUMMARY:U S:N C:A S:1.5 SS:0.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-1\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9e85a50cd63c83851a1775fa462cfe81315a5562@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T133800
+DTEND;TZID=Europe/Amsterdam:20261224T143500
+SUMMARY:A S:A C:A S:5.5 SS:4.5 CS:5.5
+DESCRIPTION:BaseScore: 5.5 (Chogh:3\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:18a322eba53d3e8f902da57c680a33149bfa0c98@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T143500
+DTEND;TZID=Europe/Amsterdam:20261224T153300
+SUMMARY:K S:N C:A S:0.5 SS:-0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:82eb18abcdd7783e25194923f9c4a8b350fae3cd@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T153300
+DTEND;TZID=Europe/Amsterdam:20261224T163100
+SUMMARY:S S:A C:A S:4.5 SS:3.5 CS:4.5
+DESCRIPTION:BaseScore: 4.5 (Chogh:2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 3.5\nContinueScore: 4.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:576c10c69ca30c203a4dc3fb7576c67c1784fd77@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T203500
+DTEND;TZID=Europe/Amsterdam:20261224T223800
+SUMMARY:R S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c8dba76001856c20c7676b0446cf911ee946e5fc@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261224T223800
+DTEND;TZID=Europe/Amsterdam:20261225T004000
+SUMMARY:K S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:447e421fce58b7c34373eefb90212fef0f1c1fd2@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T004000
+DTEND;TZID=Europe/Amsterdam:20261225T024300
+SUMMARY:L S:A C:A S:4.5 SS:3.5 CS:4.5
+DESCRIPTION:BaseScore: 4.5 (Chogh:2\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 3.5\nContinueScore: 4.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:24bed2fa05791e6a363e712fe9b4636e52a9ad6d@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T024300
+DTEND;TZID=Europe/Amsterdam:20261225T044500
+SUMMARY:U S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-1\, Tara:1\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Ardra / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:65aed8a2bec0906c3d497ceda3d2fec4279dcc57@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T094800
+DTEND;TZID=Europe/Amsterdam:20261225T104500
+SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
+DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fc45961323652a25aa8ac92de60e3bcfef567448@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T104500
+DTEND;TZID=Europe/Amsterdam:20261225T114300
+SUMMARY:A S:A C:A S:6.5 SS:5.5 CS:6.5
+DESCRIPTION:BaseScore: 6.5 (Chogh:3\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 5.5\nContinueScore: 6.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:77481f5cfde76614c6f846b14b3ebefec9d00491@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T114300
+DTEND;TZID=Europe/Amsterdam:20261225T124100
+SUMMARY:K S:N C:A S:1.5 SS:0.5 CS:2.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 2.5\nAbhijit: Yes\nTransit: Punarvasu / Mithuna\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Abhijit Muhurat\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:691963f5f2d0cc6cb1a23dcf70b84913481960e4@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T133800
+DTEND;TZID=Europe/Amsterdam:20261225T143600
+SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d99cb0d4217c5cd0cc3d5cfd28e8b2a11d3c0980@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T143600
+DTEND;TZID=Europe/Amsterdam:20261225T153400
+SUMMARY:U S:A C:A S:2.5 SS:1.5 CS:2.5
+DESCRIPTION:BaseScore: 2.5 (Chogh:-1\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 2.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:722e6cbba11d2240cfed8db45c3107b290cb6fed@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T163100
+DTEND;TZID=Europe/Amsterdam:20261225T183400
+SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:94f874ffd8bebeb465811b3f4f6565d22a28b5f3@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T183400
+DTEND;TZID=Europe/Amsterdam:20261225T203600
+SUMMARY:K S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d8b471e832012c73162127dd0691ab64712c6437@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261225T203600
+DTEND;TZID=Europe/Amsterdam:20261225T223800
+SUMMARY:L S:A C:A S:5.5 SS:4.5 CS:5.5
+DESCRIPTION:BaseScore: 5.5 (Chogh:2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 4.5\nContinueScore: 5.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bc4319ec51458501b1b690ce25c05bffc4902df3@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T064800
+DTEND;TZID=Europe/Amsterdam:20261226T085000
+SUMMARY:R S:A C:A S:1.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 1.5 (Chogh:-2\, Tara:2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: No\nTransit: Punarvasu / Mithuna\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:30e4153dbe660e60d76509ac30535bbd75d1ac4c@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T085000
+DTEND;TZID=Europe/Amsterdam:20261226T094800
+SUMMARY:K S:N C:A S:-0.5 SS:-2.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -2.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\, Gulikai Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9e02933c393909227083a60e22c67f42c179d7f9@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T104600
+DTEND;TZID=Europe/Amsterdam:20261226T114300
+SUMMARY:R S:N C:A S:-0.5 SS:-1.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Avoid\nContinue: Allowed\nTags: Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd78ae743e5ce2d245b1bb2e0ba646c5abcdaf0@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T114300
+DTEND;TZID=Europe/Amsterdam:20261226T124100
+SUMMARY:U S:A C:A S:0.5 SS:1.5 CS:1.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 1.5\nAbhijit: Yes\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: Abhijit Muhurat\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6f7ad0f871648bbe499d4d5832f918affd1e51a8@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T133900
+DTEND;TZID=Europe/Amsterdam:20261226T143700
+SUMMARY:L S:A C:A S:3.5 SS:1.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 1.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: Vaar Vela\, Yamaganda\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4d6922e4832bbd41388d60f4ac42f09f11396b61@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T153400
+DTEND;TZID=Europe/Amsterdam:20261226T163200
+SUMMARY:K S:N C:A S:-0.5 SS:-1.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -1.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Avoid\nContinue: Allowed\nTags: Kaal Vela\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2eb3e0802fdd65df4b02be7f875973acb674693d@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T163200
+DTEND;TZID=Europe/Amsterdam:20261226T183400
+SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f10b428a7bad5842bdf5abab094a99a99cfc314b@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261226T183400
+DTEND;TZID=Europe/Amsterdam:20261226T203700
+SUMMARY:U S:A C:A S:0.5 SS:0.5 CS:0.5
+DESCRIPTION:BaseScore: 0.5 (Chogh:-1\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 0.5\nContinueScore: 0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:210ca17cc08e935a4ba048b5c668582aed2e7179@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261227T024300
+DTEND;TZID=Europe/Amsterdam:20261227T044600
+SUMMARY:R S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd285eb02ee8aa7eb6127e94c775ba978ce11ed@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261227T044600
+DTEND;TZID=Europe/Amsterdam:20261227T064800
+SUMMARY:K S:A C:A S:-0.5 SS:-0.5 CS:-0.5
+DESCRIPTION:BaseScore: -0.5 (Chogh:-2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -0.5\nContinueScore: -0.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: None\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa440d9798f8eb1e81e6dff83ff1178b06a240e@muhurat-ams
+DTSTAMP:20261127T080044
+DTSTART;TZID=Europe/Amsterdam:20261227T064800
+DTEND;TZID=Europe/Amsterdam:20261227T085000
+SUMMARY:L S:A C:A S:3.5 SS:2.5 CS:3.5
+DESCRIPTION:BaseScore: 3.5 (Chogh:2\, Tara:-1\, Chandra:1\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: 2.5\nContinueScore: 3.5\nAbhijit: No\nTransit: Pushya / Karka\nStart: Allowed\nContinue: Allowed\nTags: Kaal Ratri\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
