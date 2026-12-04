@@ -5,4 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Choghadiya AVOID (Amsterdam)
 X-WR-TIMEZONE:Europe/Amsterdam
+BEGIN:VEVENT
+UID:08926c283e9300854aed43352ecec778470241f4@muhurat-ams
+DTSTAMP:20261204T080043
+DTSTART;TZID=Europe/Amsterdam:20270101T114600
+DTEND;TZID=Europe/Amsterdam:20270101T124400
+SUMMARY:K S:N C:N S:-2.5 SS:-3.5 CS:-1.5
+DESCRIPTION:BaseScore: -2.5 (Chogh:-2\, Tara:-2\, Chandra:0\, Dasha:1.5 (MD:Venus AD:Jupiter))\nStartScore: -3.5\nContinueScore: -1.5\nAbhijit: Yes\nTransit: Chitra / Tula\nStart: Avoid\nContinue: Avoid\nTags: Kaal Vela\, Abhijit Muhurat\, Rahu Kalam\nLocation: Amsterdam (geoname-id=2759794)\nSource: drikpanchang.com
+STATUS:CONFIRMED
+END:VEVENT
 END:VCALENDAR
